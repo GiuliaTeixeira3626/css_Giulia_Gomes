@@ -1,0 +1,42 @@
+
+
+.container {
+    background-color: green; 
+    color: black; 
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+.cabecalho {
+    background-color: grey;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.titulo-principal {
+    color: yellow;
+    font-weight: bold;
+    font-size: 32px;
+}
+.subtitulo-cabecalho {
+    color: aliceblue;
+}
+.conteudo {
+    background-color: white;
+    color: plum;
+}
+.conteudo p {
+    color: #E4005A;
+    font-size: 42px;
+}
+.conteudo_novo {
+    color: purple;           
+    vertical-align: sub;     
+    font-size: 24px;
+}
+@media screen and (max-width: 480px) {
+    .container {
+        background-color: #ADD8E6; 
+    }
+}
